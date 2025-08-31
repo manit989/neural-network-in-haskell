@@ -1,0 +1,18 @@
+cabal-version:   3.14
+name:            neural-network-hs
+version:         0.1.0.0
+license:         NONE
+author:          manit989
+maintainer:      manit17102006@gmail.com
+build-type:      Simple
+extra-doc-files: CHANGELOG.md
+
+common warnings
+    ghc-options: -Wall
+
+executable neural-network-hs
+    import:           warnings
+    main-is:          Main.hs
+    build-depends:    base ^>=4.17.2.1,hmatrix,vector,random
+    hs-source-dirs:   app
+    default-language: Haskell2010
